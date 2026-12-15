@@ -1,14 +1,27 @@
-[HSBC_UK_CRD_RCC]
-account = "Rewards Credit Card"
+[HSBC_UK_CRD_VSA]
+account = "Visa Credit Card"
 company_key = 'HSBC_UK'
 account_type_key = 'CRD'
 statement_type_key = 'HSBC_UK_CRD'
 exclude_last_n_pages = 1
 currency = "GBP"
-    [HSBC_UK_CRD_RCC.config]
+    [HSBC_UK_CRD_VSA.config]
     config = 'Account Info'
     locations = [{page_number = 1, top_left = [275, 20], bottom_right = [575, 70]}]
-    field = {field = 'account', vital=true, type="string", string_pattern ='^Your[\s]*Rewards[\s]*Credit[\s]*Card[\s]*statement[\s]*'}
+    field = {field = 'account', vital=true, type="string", string_pattern ='^Your[\s]*Visa[\s]*Card[\s]*statement[\s]*'}
+
+
+[HSBC_UK_CRD_PRM]
+account = "Premier Credit Card"
+company_key = 'HSBC_UK'
+account_type_key = 'CRD'
+statement_type_key = 'HSBC_UK_CRD'
+exclude_last_n_pages = 1
+currency = "GBP"
+    [HSBC_UK_CRD_PRM.config]
+    config = 'Account Info'
+    locations = [{page_number = 1, top_left = [260, 12], bottom_right = [570, 40]}]
+    field = {field = 'account', vital=true, type="string", string_pattern ='^Your[\s]*HSBC[\s]*Prem[\s]*ier[\s]*Credit[\s]*Card*'}
 
 [HSBC_UK_SAV_FLX]
 account = "Flexible Saver"
@@ -45,6 +58,18 @@ currency = "GBP"
     config = 'Account Info'
     locations = [{page_number = 1, top_left = [25, 400], bottom_right = [270, 445]}]
     field = {field = 'account', vital=true, type = "string", string_pattern = '^Your[\s]*HSBC[\s]*Advance'}
+
+[HSBC_UK_CUR_PRM]
+account = "HSBC Premier"
+company_key = 'HSBC_UK'
+account_type_key = 'CUR'
+statement_type_key = 'HSBC_UK_CUR'
+exclude_last_n_pages = 1
+currency = "GBP"
+    [HSBC_UK_CUR_PRM.config]
+    config = 'Account Info'
+    locations = [{page_number = 1, top_left = [25, 400], bottom_right = [270, 445]}]
+    field = {field = 'account', vital=true, type = "string", string_pattern = '^Your[\s]*Premier[\s]*Bank[\s]*Account'}
 
 [HSBC_UK_SAV_OBS]
 account = "Online Bonus Saver"
